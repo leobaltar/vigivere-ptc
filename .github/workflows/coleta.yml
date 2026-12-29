@@ -1,0 +1,24 @@
+name: Coleta diaria
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  push:
+    paths: [coletor.py, .github/workflows/coleta.yml]
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 coletor.py
+      - name: Guardar os dados
+        if: always()
+        run: |
+          git config user.name "robo-coletor"
+          git config user.email "actions@users.noreply.github.com"
+          for f in dados.json diagnostico.json; do [ -f $f ] && git add $f; done
+          git diff --cached --quiet || git commit -m "Atualiza dados"
+          git pull --rebase && git push
