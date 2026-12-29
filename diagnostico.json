@@ -3,7 +3,7 @@
   {
    "pagina": "Servidores",
    "consulta": {
-    "drpAno": "2025",
+    "drpAno": "2026",
     "DataInicial": "Janeiro",
     "DataFinal": "Dezembro",
     "drpSituacao": "Todos",
@@ -44,7 +44,7 @@
   {
    "pagina": "Servidores",
    "consulta": {
-    "drpAno": "2026",
+    "drpAno": "2025",
     "DataInicial": "Janeiro",
     "DataFinal": "Dezembro",
     "drpSituacao": "Todos",
