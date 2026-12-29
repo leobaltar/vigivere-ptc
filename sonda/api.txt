@@ -1,0 +1,11 @@
+indice: https://www.patrocinio.mg.leg.br/captcha | text/html | 1553 caracteres
+FALHOU: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificação de segurança</title>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <style>
+        body { marg

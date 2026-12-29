@@ -1,0 +1,28 @@
+
+## Novembro/2026 opcoes={'ctl00$MainContent$drpAno': [['2026', '2026'], ['2025', '2025'], ['2024', '2024'], ['2023', '2023'], ['2022', '2022'], ['2021', '2021'], ['2020', '2020'], ['2019', '2019'], ['2018', '2018'], ['2017', '2017'], ['2016', '2016'], ['2015', '2015'], ['2014', '2014']], 'ctl00$MainContent$drpMes': [['1', 'Janeiro'], ['2', 'Fevereiro'], ['3', 'Março'], ['4', 'Abril'], ['5', 'Maio'], ['6', 'Junho'], ['7', 'julho'], ['8', 'Agosto'], ['9', 'Setembro'], ['10', 'Outubro'], ['11', 'Novembro'], ['12', 'Dezembro']], 'ctl00$MainContent$drpTipoPagamento': [['1', 'Mensal'], ['4', '13º Salário']]}
+enviado={'ctl00$searchInput': '', 'ctl00$MainContent$drpAno': '2026', 'ctl00$MainContent$drpMes': '11', 'ctl00$MainContent$drpTipoPagamento': '1', 'ctl00$MainContent$txtDescricao': ''}
+### CSV direto
+tipo: text/csvattachment; filename=RemuneracaoServidores-2026-11.csv | tamanho: 0
+0 linhas; cabecalho: 
+### Pesquisar
+tipo: text/html; charset=utf-8 | tamanho: 14453
+texto: Consultar Remunerações dos Servidores. Você está aqui: Página Principal Remuneração dos Servidores Ano: Mês: Tipo: Servidor: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Exportar Dados : Remuneração dos Servidores! Abaixo será exibido os resultados da pesquisa. &copy; 2026 - C&#226;mara Municipal de Patroc&#237;nio
+nomes: ctl00$MainContent$btnCSV, ctl00$MainContent$btnPDF, ctl00$MainContent$btnWord, ctl00$MainContent$drpAno, ctl00$MainContent$drpMes, ctl00$MainContent$drpTipoPagamento, ctl00$MainContent$imgPesquisar, ctl00$MainContent$txtDescricao
+postbacks: 
+### CSV depois de pesquisar
+tipo: text/csvattachment; filename=RemuneracaoServidores-2026-11.csv | tamanho: 0
+0 linhas; cabecalho: 
+
+## Março/2025 opcoes={'ctl00$MainContent$drpAno': [['2026', '2026'], ['2025', '2025'], ['2024', '2024'], ['2023', '2023'], ['2022', '2022'], ['2021', '2021'], ['2020', '2020'], ['2019', '2019'], ['2018', '2018'], ['2017', '2017'], ['2016', '2016'], ['2015', '2015'], ['2014', '2014']], 'ctl00$MainContent$drpMes': [['1', 'Janeiro'], ['2', 'Fevereiro'], ['3', 'Março'], ['4', 'Abril'], ['5', 'Maio'], ['6', 'Junho'], ['7', 'julho'], ['8', 'Agosto'], ['9', 'Setembro'], ['10', 'Outubro'], ['11', 'Novembro'], ['12', 'Dezembro']], 'ctl00$MainContent$drpTipoPagamento': [['1', 'Mensal'], ['4', '13º Salário']]}
+enviado={'ctl00$searchInput': '', 'ctl00$MainContent$drpAno': '2025', 'ctl00$MainContent$drpMes': '3', 'ctl00$MainContent$drpTipoPagamento': '1', 'ctl00$MainContent$txtDescricao': ''}
+### CSV direto
+tipo: text/csvattachment; filename=RemuneracaoServidores-2025-3.csv | tamanho: 0
+0 linhas; cabecalho: 
+### Pesquisar
+tipo: text/html; charset=utf-8 | tamanho: 14453
+texto: Consultar Remunerações dos Servidores. Você está aqui: Página Principal Remuneração dos Servidores Ano: Mês: Tipo: Servidor: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Exportar Dados : Remuneração dos Servidores! Abaixo será exibido os resultados da pesquisa. &copy; 2026 - C&#226;mara Municipal de Patroc&#237;nio
+nomes: ctl00$MainContent$btnCSV, ctl00$MainContent$btnPDF, ctl00$MainContent$btnWord, ctl00$MainContent$drpAno, ctl00$MainContent$drpMes, ctl00$MainContent$drpTipoPagamento, ctl00$MainContent$imgPesquisar, ctl00$MainContent$txtDescricao
+postbacks: 
+### CSV depois de pesquisar
+tipo: text/csvattachment; filename=RemuneracaoServidores-2025-3.csv | tamanho: 0
+0 linhas; cabecalho: 
