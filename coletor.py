@@ -74,40 +74,26 @@ def dinheiro(s):
     except ValueError: return 0.0
 
 def principal():
-    hoje = datetime.date.today(); erros = []; vereadores = {}; pagos = []; diarias = []
-    for ano in range(2025, hoje.year + 1):
+    hoje = datetime.date.today(); erros = []; diarias = []; subsidios = {}
+    nomes = {sem(v["nome"]): v["nome"] for v in json.load(open("camara.json"))["vereadores"]}
+    for ano in range(hoje.year, 2024, -1):
         try:
-            for l in consulta("Servidores", drpAno=str(ano), DataInicial="Janeiro", DataFinal="Dezembro",
-                              drpSituacao="Todos", drpTipoContrato="CARGO ELETIVO"):
-                k = coluna(l, "nome", "servidor")
-                cargo = sem(" ".join(l.values()))
-                if k and "prefeito" not in cargo: vereadores[sem(l[k])] = l[k]
+            linhas = consulta("Servidores", drpAno=str(ano), DataInicial="Janeiro", DataFinal="Dezembro",
+                              drpSituacao="Todos", drpTipoContrato="CARGO ELETIVO")
+            for l in sorted(linhas, key=lambda l: dinheiro(l.get("NI_MATRICULA")), reverse=True):
+                n = nomes.get(sem(l.get("DS_NOME", "")))
+                if n and dinheiro(l.get("SALARIO")): subsidios.setdefault(n, dinheiro(l["SALARIO"]))
         except Exception as e: erros.append(f"servidores {ano}: {e!r}")
     for ano in range(2025, hoje.year + 1):
-        for m, mes in enumerate(MESES, 1):
-            if (ano, m) > (hoje.year, hoje.month): break
-            for tipo in ("Mensal", "13º Salário"):
-                try:
-                    for l in consulta("RemuneracaoServidores", drpAno=str(ano), drpMes=mes, drpTipoPagamento=tipo):
-                        k = coluna(l, "nome", "servidor"); v = coluna(l, "bruto", "provento", "remunera", "salario", "total", "valor")
-                        if k and v and sem(l[k]) in vereadores:
-                            pagos.append({"nome": vereadores[sem(l[k])], "mes": f"{ano}-{m:02d}", "tipo": tipo,
-                                          "valor": dinheiro(l[v]), "coluna": v})
-                except Exception as e: erros.append(f"remuneração {mes}/{ano} {tipo}: {e!r}")
         try:
             for l in consulta("DespesasViagens", drpAno=str(ano), DataInicial="Janeiro", DataFinal="Dezembro"):
-                k = coluna(l, "favorecido", "credor", "nome", "servidor", "fornecedor")
-                v = coluna(l, "pago", "valor")
-                if k and v:
-                    achou = next((n for s, n in vereadores.items() if s in sem(l[k])), None)
-                    if achou: diarias.append({"nome": achou, "ano": ano, "valor": dinheiro(l[v]),
-                                              "detalhes": {a: b for a, b in l.items() if b}})
+                n = next((v for s, v in nomes.items() if s in sem(l.get("NOME_FORNECEDOR", ""))), None)
+                if n: diarias.append({"nome": n, "data": l.get("DATA_EMPENHO", ""), "valor": dinheiro(l.get("VR_PAGO"))})
         except Exception as e: erros.append(f"diárias {ano}: {e!r}")
     json.dump({"diagnostico": diag, "erros": erros}, open("diagnostico.json", "w"), ensure_ascii=False, indent=1)
-    if not vereadores or not pagos:
+    if not subsidios or any("diárias" in e for e in erros):
         raise SystemExit("Coleta incompleta: mantive os dados anteriores. Veja diagnostico.json")
     json.dump({"atualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"),
-               "conferido": False, "falhas": len(erros), "vereadores": sorted(vereadores.values()),
-               "pagos": pagos, "diarias": diarias}, open("dados.json", "w"), ensure_ascii=False)
+               "conferido": False, "subsidios": subsidios, "diarias": diarias}, open("dados.json", "w"), ensure_ascii=False)
 
 if __name__ == "__main__": principal()
