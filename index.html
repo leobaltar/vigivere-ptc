@@ -1,0 +1,29 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vigivere Patrocínio</title><style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#1f2a26;font:16px/1.5 system-ui,sans-serif}main{max-width:920px;margin:auto;padding:18px}
+a{color:#14463A}h2{color:#14463A;border-left:8px solid #B5532F;padding-left:10px;margin-top:32px}
+header,footer{background:#14463A;color:#fff;border-radius:16px;padding:28px 20px}header{border-bottom:8px solid #B5532F}
+h1{margin:0;font-size:2.6rem;color:#E9C46A}h1 span{display:block;font-size:1.6rem;text-transform:uppercase}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:14px}.c{border:1px solid #ddd;border-radius:16px;padding:14px}
+.t{background:#E9C46A;color:#14463A;border:0;text-align:center}.t b{display:block;font-size:2rem}
+input{width:100%;font:inherit;padding:14px;border:2px solid #14463A;border-radius:14px}small{color:#5d6670}footer{margin-top:48px;font-size:13px}footer a{color:#E9C46A}
+#av{background:#fbeee6;border:2px solid #B5532F;border-radius:12px;padding:12px;margin-top:14px}
+</style></head><body><main>
+<header><h1>Vigivere <span>Patrocínio</span></h1><p>Transparência que o cidadão entende.<br>De acordo com o Portal da Transparência da Câmara.</p></header>
+<div id="av">Carregando…</div><div class="g" id="tot"></div>
+<h2>Vereadores</h2><input id="q" placeholder="Buscar vereador pelo nome" aria-label="Buscar vereador"><div class="g" id="v"></div>
+<h2>Presença e propostas</h2><p>Ainda não disponíveis: dependem de acesso automatizado ao site da Câmara.</p>
+<h2>Como calculamos</h2><p>Somamos os valores publicados na folha (mensal e 13º) e nas despesas de viagem desde janeiro de 2025, só para quem consta como cargo eletivo de vereador. Fonte: <a href="http://735c07fc277d.sn.mynetname.net:9595/">Portal da Transparência</a>.</p>
+<footer>Projeto independente de <a href="https://www.linkedin.com/in/leonardobaltar">Leonardo Baltar</a> · <a href="mailto:vigivere@gmail.com">vigivere@gmail.com</a><br>Sem vínculo com a Câmara, a Prefeitura ou partidos.</footer></main>
+<script>
+const $=i=>document.getElementById(i),R=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}),S=a=>a.reduce((s,x)=>s+x.valor,0),
+N=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(),
+E=(t,x,c)=>{const e=document.createElement(t);e.textContent=x;if(c)e.className=c;return e};
+fetch("dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+const av=$("av");av.textContent=(d.conferido?"":"Versão em teste: valores ainda em conferência. ")+(d.falhas?"Algumas consultas falharam; os totais podem estar incompletos. ":"")+"Atualizado em "+new Date(d.atualizado).toLocaleDateString("pt-BR")+".";
+for(const[t,a]of[["Remuneração bruta desde 2025",d.pagos],["Diárias e viagens desde 2025",d.diarias]]){const c=E("div",t,"c t");c.append(E("b",R(S(a))));$("tot").append(c)}
+const mostra=()=>{$("v").replaceChildren(...d.vereadores.filter(n=>N(n).includes(N($("q").value))).map(n=>{
+const c=E("div","","c"),p=d.pagos.filter(x=>x.nome==n),v=d.diarias.filter(x=>x.nome==n);
+c.append(E("b",n),E("div","Remuneração: "+R(S(p))),E("div","Diárias e viagens: "+R(S(v))),E("small",new Set(p.map(x=>x.mes)).size+" meses na folha · "+v.length+" lançamentos de viagem"));return c}))};
+$("q").oninput=mostra;mostra()}).catch(()=>$("av").textContent="Os dados ainda não foram coletados.");
+</script></body></html>
