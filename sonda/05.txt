@@ -1,0 +1,43 @@
+http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/Sic_Presencial
+
+## TEXTO
+SIC Presencial
+Principal
+Fale Conosco
+Acessibilidade
+-
+A
++
+A
+Cadastrar
+Entrar
+Pesquisar no site
+SIC Presencial
+Você está aqui:
+Página Principal
+SIC Presencial
+Sistema de Informação ao Cidadão - Presencial.
+Câmara Municipal de Patrocínio/MG
+Rua Joaquim Carlos dos Santos, nº 199
+CEP 38747-056 - Patrocínio/MG
+(34) 3515-3200
+Manhã das 8h às 11h e a tarde das 13h às 17h30
+© 2026 - Câmara Municipal de Patrocínio
+
+## CAMPOS
+form method=post action=./Sic_Presencial id=ctl01
+input type=hidden name=__VIEWSTATE id=__VIEWSTATE
+input type=hidden name=__VIEWSTATEGENERATOR id=__VIEWSTATEGENERATOR
+input type=hidden name=__EVENTVALIDATION id=__EVENTVALIDATION
+button type=button
+input name=ctl00$searchInput type=text id=searchInput
+button type=button
+
+## LINKS
+Principal | http://735c07fc277d.sn.mynetname.net:9595/
+Fale Conosco | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/Fale_Conosco
+Acessibilidade | http://735c07fc277d.sn.mynetname.net:9595/Form/Acessibilidade.aspx
+Cadastrar | http://735c07fc277d.sn.mynetname.net:9595/Account/Register
+Entrar | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/HomeAcessoInformacao
+Página Principal | http://735c07fc277d.sn.mynetname.net:9595/
+ | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/Sic_Presencial

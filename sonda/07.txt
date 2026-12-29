@@ -1,0 +1,138 @@
+http://735c07fc277d.sn.mynetname.net:9595/Form/Servidores
+
+## TEXTO
+Servidores
+Principal
+Fale Conosco
+Acessibilidade
+-
+A
++
+A
+Cadastrar
+Entrar
+Pesquisar no site
+Servidores
+Consultar Servidores.
+Você está aqui:
+Página Principal
+Servidores
+Ano:
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+Início:
+Janeiro
+Fevereiro
+Março
+Abril
+Maio
+Junho
+Julho
+Agosto
+Setembro
+Outubro
+Novembro
+Dezembro
+Fim:
+Janeiro
+Fevereiro
+Março
+Abril
+Maio
+Junho
+Julho
+Agosto
+Setembro
+Outubro
+Novembro
+Dezembro
+Nome:
+Situação:
+Ativos
+Desligados
+Todos
+Tipo de Contrato:
+EFETIVO
+COMISSIONADO
+CONTRATADO
+APOSENTADO
+CONCURSADO
+CARGO ELETIVO
+PENSIONISTA
+PREFEITO
+VICE-PREFEITO
+ESTÁVEL
+EFETIVO COMISSIONADO
+Exportar Dados :
+Observação:
+A legislação municipal não permite que nenhum(a) servidor(a) publico(a) deste município receba jetons de qualquer espécie. Ajudas de custo, auxílios ou verbas indenizatórias não são percebidas na folha de pagamento de pessoal.
+Servidores!
+Abaixo será exibido os resultados da pesquisa.
+×
+Detalhamento
+Informações do Servidor:
+Matrícula:
+Servidor:
+Nível:
+Grau:
+Tipo de Contrato:
+Fonte de Recurso:
+Data de Admissão:
+Informações do Cargo:
+Função:
+Salário:
+Data de Início:
+Data da Posse:
+Data de Nomeação:
+Horas Semanais:
+Horas Mensais:
+Local de Trabalho:
+Decreto:
+Portaria:
+Vinculo:
+Atenção:
+os valores recebidos pelo servidor(a) podem ser inferiores aos ora divulgados, por não estarem aqui demonstrados os descontos pessoais ou extraordinários. À exceção dos descontos pessoais (tais como pensões e consignações), que, por sua natureza, não podem ser divulgados.
+Fechar
+© 2026 - Câmara Municipal de Patrocínio
+
+## CAMPOS
+form method=post action=./Servidores id=ctl01
+input type=hidden name=__VIEWSTATE id=__VIEWSTATE
+input type=hidden name=__VIEWSTATEGENERATOR id=__VIEWSTATEGENERATOR
+input type=hidden name=__VIEWSTATEENCRYPTED id=__VIEWSTATEENCRYPTED
+input type=hidden name=__EVENTVALIDATION id=__EVENTVALIDATION
+button type=button
+input name=ctl00$searchInput type=text id=searchInput
+button type=button
+select name=ctl00$MainContent$drpAno id=MainContent_drpAno
+select name=ctl00$MainContent$DataInicial id=MainContent_DataInicial
+select name=ctl00$MainContent$DataFinal id=MainContent_DataFinal
+input name=ctl00$MainContent$txtNome type=text id=MainContent_txtNome
+select name=ctl00$MainContent$drpSituacao id=MainContent_drpSituacao
+select name=ctl00$MainContent$drpTipoContrato id=MainContent_drpTipoContrato
+input type=submit name=ctl00$MainContent$imgPesquisar id=MainContent_imgPesquisar
+input type=image name=ctl00$MainContent$btnPDF id=MainContent_btnPDF src=../Library/imagens/pdf.png
+input type=image name=ctl00$MainContent$btnWord id=MainContent_btnWord src=../Library/imagens/doc.png
+input type=image name=ctl00$MainContent$btnCSV id=MainContent_btnCSV src=../Library/imagens/csv.png
+button type=button
+input type=hidden name=ctl00$MainContent$CollapsiblePanelExtender1_ClientState id=MainContent_CollapsiblePanelExtender1_ClientState
+button type=button
+
+## LINKS
+Principal | http://735c07fc277d.sn.mynetname.net:9595/
+Fale Conosco | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/Fale_Conosco
+Acessibilidade | http://735c07fc277d.sn.mynetname.net:9595/Form/Acessibilidade.aspx
+Cadastrar | http://735c07fc277d.sn.mynetname.net:9595/Account/Register
+Entrar | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/HomeAcessoInformacao
+Página Principal | http://735c07fc277d.sn.mynetname.net:9595/

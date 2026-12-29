@@ -1,0 +1,139 @@
+http://735c07fc277d.sn.mynetname.net:9595/
+
+## TEXTO
+Home Page
+Principal
+Fale Conosco
+Acessibilidade
+-
+A
++
+A
+Cadastrar
+Entrar
+Pesquisar no site
+Portal da Transparência
+Câmara Municipal de Patrocínio
+Mais Informações »
+Receitas
+Receitas Orçamentárias
+Receitas ExtraOrçamentárias
+Receitas Previstas x Realizadas
+Despesas
+Despesas Orçamentárias
+Despesas ExtraOrçamentárias
+Despesas de Viagens
+Despesas de Viagens
+Valor da Diária de Viagem
+Licitações
+Processos Licitatórios
+Editais
+Editais
+Contratos / Convênios
+Contratos
+Inteiro teor de contratos e Aditivos
+Pessoal / Concursos
+Quadro de Pessoal
+Níveis Salariais
+Servidores
+Remuneração dos Servidores
+Despesas com Pessoal
+Concurso
+Informações Financeiras
+Plano Plurianual - PPA
+Lei de Diretrizes - LDO
+Lei de Diretrizes - LDO PDF
+Lei Orçamentária Anual - LOA
+Prestação de Contas
+Relatório da Execução Orçamentária - RREO
+Relatório de Gestão Fiscal - RGF PDF
+Balancetes
+Balancete das Receitas
+Balancete das Despesas
+Legislação
+Lei Federal de Resposanbilidade Fiscal
+Lei Federal 12.527/2011
+Decreto Estadual 45.969/2012
+Legislação Municipal
+Atos Normativos
+E-Sic
+Fale Conosco
+E-Sic
+Consulta Nro Protocolo
+Sic - Presencial
+Perguntas Frequentes
+Ouvidoria
+Ouvidoria
+Outras Informações
+Câmara Municipal de Patrocínio
+Lei de Responsabilidade Fiscal
+Criada para alterar a lei de responsabilidade fiscal (Lei Complementar nº 101, de 4 de maio de 2000), no tocante à transparência de gestão. A grande novidade trazida por ela foi a determinação de que a União, os Estados, o Distrito Federal e os Municípios disponibilizassem, em meio eletrônico e tempo real, informações pormenorizadas sobre sua execução orçamentária e financeira.
+Entende-se por "tempo real", segundo Decreto nº 7.185/2010, a exibição da informação até o primeiro dia útil subsequente à data do registro contábil no sistema adotado pelo município, sem prejuízo do desempenho e da preservação das rotinas de segurança operacional necessários ao seu pleno funcionamento. As informações a serem exibidas estão previstas pelo mesmo decreto citado anteriormente.
+A transparência é nosso maior legado.
+Mais Informações »
+© 2026 - Câmara Municipal de Patrocínio
+
+## CAMPOS
+form method=post action=./ id=ctl01
+input type=hidden name=__VIEWSTATE id=__VIEWSTATE
+input type=hidden name=__VIEWSTATEGENERATOR id=__VIEWSTATEGENERATOR
+input type=hidden name=__EVENTVALIDATION id=__EVENTVALIDATION
+button type=button
+input name=ctl00$searchInput type=text id=searchInput
+button type=button
+
+## LINKS
+Principal | http://735c07fc277d.sn.mynetname.net:9595/
+Fale Conosco | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/Fale_Conosco
+Acessibilidade | http://735c07fc277d.sn.mynetname.net:9595/Form/Acessibilidade.aspx
+Cadastrar | http://735c07fc277d.sn.mynetname.net:9595/Account/Register
+Entrar | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/HomeAcessoInformacao
+Receitas | http://735c07fc277d.sn.mynetname.net:9595/
+Receitas Orçamentárias | http://735c07fc277d.sn.mynetname.net:9595/Form/Receitas
+Receitas ExtraOrçamentárias | http://735c07fc277d.sn.mynetname.net:9595/Form/ReceitasExtra
+Receitas Previstas x Realizadas | http://735c07fc277d.sn.mynetname.net:9595/Form/ReceitasPrevistasRealizadas
+Despesas | http://735c07fc277d.sn.mynetname.net:9595/
+Despesas Orçamentárias | http://735c07fc277d.sn.mynetname.net:9595/Form/Despesas
+Despesas ExtraOrçamentárias | http://735c07fc277d.sn.mynetname.net:9595/Form/DespesasExtra
+Despesas de Viagens | http://735c07fc277d.sn.mynetname.net:9595/
+Despesas de Viagens | http://735c07fc277d.sn.mynetname.net:9595/Form/DespesasViagens
+Valor da Diária de Viagem | https://www.patrocinio.mg.leg.br/transparencia/valor-de-diaria-de-viagem/valor-diarias-de-viagem
+Licitações | http://735c07fc277d.sn.mynetname.net:9595/
+Processos Licitatórios | http://735c07fc277d.sn.mynetname.net:9595/Form/Licitacoes
+Editais | http://735c07fc277d.sn.mynetname.net:9595/
+Editais | https://www.patrocinio.mg.leg.br/transparencia/licitacoes-e-contratos/
+Contratos / Convênios | http://735c07fc277d.sn.mynetname.net:9595/
+Contratos | http://735c07fc277d.sn.mynetname.net:9595/Form/Contratos
+Inteiro teor de contratos e Aditivos | https://www.patrocinio.mg.leg.br/transparencia/licitacoes-e-contratos/inteiro-teor-de-contratos-e-aditivos
+Pessoal / Concursos | http://735c07fc277d.sn.mynetname.net:9595/
+Quadro de Pessoal | http://735c07fc277d.sn.mynetname.net:9595/Form/QuadroPessoal
+Níveis Salariais | http://735c07fc277d.sn.mynetname.net:9595/Form/NivelSalarial
+Servidores | http://735c07fc277d.sn.mynetname.net:9595/Form/Servidores
+Remuneração dos Servidores | http://735c07fc277d.sn.mynetname.net:9595/Form/RemuneracaoServidores
+Despesas com Pessoal | http://735c07fc277d.sn.mynetname.net:9595/Form/DespesaComPessoal
+Concurso | http://735c07fc277d.sn.mynetname.net:9595/Form/Concurso
+Informações Financeiras | http://735c07fc277d.sn.mynetname.net:9595/
+Plano Plurianual - PPA | http://735c07fc277d.sn.mynetname.net:9595/Form/PPA
+Lei de Diretrizes - LDO | http://735c07fc277d.sn.mynetname.net:9595/Form/LDO
+Lei de Diretrizes - LDO PDF | http://735c07fc277d.sn.mynetname.net:9595/Form/LDOPDF
+Lei Orçamentária Anual - LOA | http://735c07fc277d.sn.mynetname.net:9595/Form/LOA
+Prestação de Contas | http://735c07fc277d.sn.mynetname.net:9595/Form/PrestacaoContas
+Relatório da Execução Orçamentária - RREO | http://735c07fc277d.sn.mynetname.net:9595/Form/RREO
+Relatório de Gestão Fiscal - RGF PDF | http://735c07fc277d.sn.mynetname.net:9595/Form/RGF_PDF
+Balancetes | http://735c07fc277d.sn.mynetname.net:9595/
+Balancete das Receitas | http://735c07fc277d.sn.mynetname.net:9595/Form/BalanceteReceita
+Balancete das Despesas | http://735c07fc277d.sn.mynetname.net:9595/Form/BalanceteDepesa
+Legislação | http://735c07fc277d.sn.mynetname.net:9595/
+Decreto Estadual 45.969/2012 | https://www.patrocinio.mg.leg.br/leis/atos
+Atos Normativos | https://www.patrocinio.mg.leg.br/leis/atos
+E-Sic | http://735c07fc277d.sn.mynetname.net:9595/
+E-Sic | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/HomeAcessoInformacao
+Consulta Nro Protocolo | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/ConsultaProtocolo
+Sic - Presencial | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/Sic_Presencial
+Perguntas Frequentes | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/Perguntas_Frequentes
+Ouvidoria | http://735c07fc277d.sn.mynetname.net:9595/
+Ouvidoria | https://www.patrocinio.mg.leg.br/ouvidoria
+Outras Informações | http://735c07fc277d.sn.mynetname.net:9595/
+Câmara Municipal de Patrocínio | https://www.patrocinio.mg.leg.br/institucional
+ | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/HomeAcessoInformacao
+ | http://735c07fc277d.sn.mynetname.net:9595/Form/e_sic/Sic_Presencial

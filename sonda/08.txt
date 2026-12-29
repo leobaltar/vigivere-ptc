@@ -1,0 +1,13 @@
+https://www.patrocinio.mg.leg.br/transparencia/valor-de-diaria-de-viagem/valor-diarias-de-viagem
+
+## TEXTO
+Verificação de segurança
+Verificação de segurança
+Confirme que você não é um robô.
+Acessar
+
+## CAMPOS
+form action=/validar method=POST
+button type=submit
+
+## LINKS
